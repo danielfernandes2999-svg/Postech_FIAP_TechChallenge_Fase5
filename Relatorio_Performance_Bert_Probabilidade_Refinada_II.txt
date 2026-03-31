@@ -1,0 +1,10 @@
+RELATÓRIO DE PERFORMANCE DO MODELO BERT 512
+========================================
+              precision    recall  f1-score   support
+
+    Negativo       1.00      0.97      0.98      2000
+    Positivo       0.97      1.00      0.98      2000
+
+    accuracy                           0.98      4000
+   macro avg       0.98      0.98      0.98      4000
+weighted avg       0.98      0.98      0.98      4000

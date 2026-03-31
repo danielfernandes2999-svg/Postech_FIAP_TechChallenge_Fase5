@@ -1,0 +1,44 @@
+=== RECLASSIFICAÇÃO: BERT 512 TOKENS ===
+Total de divergências encontradas na amostra: 13567
+------------------------------------------------------------
+
+EXEMPLO 1 (Index Original: 3)
+Rótulo Original (Banco): POSITIVO (1)
+Novo Rótulo (BERT 512): NEGATIVO (0)
+Narrativa do Consumidor:
+im really sure happen mail letter credit bureaus continuously thus far get responsemy name file complaint falsely report mislead informationthere third party involvedplease review upload letter
+
+================================================================================
+
+EXEMPLO 2 (Index Original: 28)
+Rótulo Original (Banco): POSITIVO (1)
+Novo Rótulo (BERT 512): NEGATIVO (0)
+Narrativa do Consumidor:
+zelle send money account never confirmation anything money swipe account
+
+================================================================================
+
+EXEMPLO 3 (Index Original: 34)
+Rótulo Original (Banco): POSITIVO (1)
+Novo Rótulo (BERT 512): NEGATIVO (0)
+Narrativa do Consumidor:
+receive debt collection letter utah file texas reference anticipation possible tax refund conn appliances may request c form internal revenue service cancel debt attorney address tx conn place lien check save receive account file complaint cfpb receive release conn today receive letter demand additional amount
+
+================================================================================
+
+EXEMPLO 4 (Index Original: 37)
+Rótulo Original (Banco): POSITIVO (1)
+Novo Rótulo (BERT 512): NEGATIVO (0)
+Narrativa do Consumidor:
+md year transworld systems inc pa re account number cease communications dear transworld union inc write regard reference account please advise fair debt collection practice act usc ss c c hear request cease communication concern debt specifically cease communications pursuant usc c c must immediately stop contact home place employment telephone mean contact may contact client intend file lawsuit notify client intend invoke specific remedy eg report credit bureau referral litigation preserve right im aware right fdcpa communication violation ss c c will document may result complaint consumer financial protection bureau lawsuit sincerely
+
+================================================================================
+
+EXEMPLO 5 (Index Original: 40)
+Rótulo Original (Banco): POSITIVO (1)
+Novo Rótulo (BERT 512): NEGATIVO (0)
+Narrativa do Consumidor:
+recently make credit card payment citi online see screen shoot make payment amount pay remain adjust new balance flex plan monthly payment please refer statement page show new balance breakout adjust new balance highlight page monthly flex plan amount requirement will open statement go page will see make payments statement issue total say payments equal subtract monthly flex plan payment remain amount remain balance adjust new balance list statement contact cit receive statement show still owe money adjust new balance request supervisor customer service rep listen complaint keep repeat credit card statement say listen fact credit card statement word null payment screen give option pay adjust new balance instead extra payment go flex payment plan supervisor helpful either continue say basically thing customer service rep towards end call supervisor say receive determination letter regard request guarantee make good offer decision days account review unacceptable phone minutes citi issue resolve inform supervisor contact attorney general federal government didnt correct error citi deceitful credit card account audit happen borrowers please feel free request call log citi show try explain issue fell deaf ears will hear frustrate call go listen facts
+
+================================================================================
+

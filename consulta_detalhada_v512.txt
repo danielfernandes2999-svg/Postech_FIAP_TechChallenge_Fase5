@@ -1,0 +1,54 @@
+
+==================== >>> EXEMPLOS POSITIVOS (1) (v512) <<< ====================
+EXEMPLO 1 | INDEX: 2
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+identity compromise somebody know please feel free contact question concern
+--------------------------------------------------------------------------------
+EXEMPLO 2 | INDEX: 5
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+receive recently collection notice bill receive disclose regard charge now even refer collections warn nothin account
+--------------------------------------------------------------------------------
+EXEMPLO 3 | INDEX: 7
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+make agree ment nc buy house another state agree will pay rent will rent apartment three months later letter collection agency tell owe dollars months rent manager agree termsthat lease will deposit back
+--------------------------------------------------------------------------------
+EXEMPLO 4 | INDEX: 13
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+back charge go debt consolidation program loss employment financial issue finish program earlier year collection agency sell back sell somehow increase call send email send certify letter proof receipt response want settle help dont know want stop make negative mark credit loss
+--------------------------------------------------------------------------------
+EXEMPLO 5 | INDEX: 14
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+transunion credit file collection balance owe
+--------------------------------------------------------------------------------
+
+==================== >>> EXEMPLOS NEGATIVOS (0) (v512) <<< ====================
+EXEMPLO 1 | INDEX: 0
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+affirm third party try collect debt company name instasmile receive pproduct mail return sender package receive affirm continue try collect debt later send debt collection agency debt fell one bureau continue show dispute success
+--------------------------------------------------------------------------------
+EXEMPLO 2 | INDEX: 1
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+th endeavor tell victim identity theft complain question specific record document come wrongdoing record question connect exchange acquire possession goods service money make authorize assume one care either way block noteworthy information credit record come due allege fraud extortion sc balance balance
+--------------------------------------------------------------------------------
+EXEMPLO 3 | INDEX: 3
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+im really sure happen mail letter credit bureaus continuously thus far get responsemy name file complaint falsely report mislead informationthere third party involvedplease review upload letter
+--------------------------------------------------------------------------------
+EXEMPLO 4 | INDEX: 4
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+back year fraudulent transactions bank account report immediately bank well fargo open claim deny state fraudulent accord investigation file police report person fraud get arrest serve time jail now provide proof bank need continue refuse pay back
+--------------------------------------------------------------------------------
+EXEMPLO 5 | INDEX: 6
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+receive letter mail open letter realize debt collector yet another debt collection agency complain try dispute lvnv fund resold account original creditor never give lvnv fund service write instructions furnish account usc section section state creditor furnish account consumers write instructions consumer creditor enough debt delete send debt indeed valid choose keep credit report debt indeed valid current owners account account resold receive letter another clear violation lvnv fund ask delete account well first violate usc c section state consumer report agency may make consumer report contain follow items information adverse item information record convictions crimes antedate report seven years allege debt record conviction clearly yet choose leave account even account close account accord law state fcra nothing consumers report unless give write instructions judgement result conviction delete lvnv able furnish account give permission dispute account accurately ask
+--------------------------------------------------------------------------------
