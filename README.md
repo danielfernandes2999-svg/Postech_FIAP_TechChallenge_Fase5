@@ -51,3 +51,19 @@ Como o projeto foi executado
 
 5 - Pesos do modelo BERT devido a limitação de espaço pode ser encontrados diretamente no notebook Kaggle:
     (https://www.kaggle.com/code/danielfernandes2999/tech-5-recuperado).
+
+6 - Atualização: Validação em Produção (Dados de Abril de 2026)
+
+Para teste, após a conclusão da Fase 5, submetemos o modelo treinado a um teste com uma base de dados 100% inédita
+(dados de Abril de 2026), simulando o modelo em produção.
+
+Resultados da Triagem (3.437 novas reclamações):
+Classe 0 (Negativo): 3.209 casos.
+Classe 1 (Positivo): 228 casos.
+
+Conteúdo disponivel na pasta Atualizacao:
+
+- Notebook atualizado (4_tech_5_Producao_Validacao_Kaggle.ipynb).
+- Painel da apresentação (painel_fraudes_processos.png)
+- Arquivo para análise de 5 exemplos positivos e 5 negativos (consulta_detalhada_apresentacao_v512.txt)
+- Dataset utilizado (dfapresentacao_sentimento_bert_v512.parquet).    
