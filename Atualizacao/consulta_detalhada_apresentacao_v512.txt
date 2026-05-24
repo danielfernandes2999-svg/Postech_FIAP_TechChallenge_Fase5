@@ -1,0 +1,54 @@
+
+==================== >>> EXEMPLOS POSITIVOS (1) (v512) <<< ====================
+EXEMPLO 1 | INDEX: 15
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+several loan right now im make payments feel much
+--------------------------------------------------------------------------------
+EXEMPLO 2 | INDEX: 55
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+service disconnect company didnt send tech pick equipment unknown us continue bill us service tell amount piece equipment turn show company receipt equipment tell balance account pay full now find balance claim unpaid bill months didnt pick equipment send outside collection agency report credit
+--------------------------------------------------------------------------------
+EXEMPLO 3 | INDEX: 58
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+call daily inquire ssd deposit yet receive notification indicate deposit account morning inform deposit make shortly several atm transactions make leave stay live possible en leave town use card town card lock contact netspend varify make transaction order card unlock use worker hang attempt call back several time today long wait soon address tell tha t worker hang im income netspend use able explain deposit refuse help
+--------------------------------------------------------------------------------
+EXEMPLO 4 | INDEX: 66
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+start receive call say owe debt didnt recall get bill amount im tell owe now receive notice clerk court owe almost speak condescend dismissive basically treat receive letter bite ago make payments online try tell chat say couldnt receive clerk court letter call business tell theres nothing now court basically theyre content us resolution
+--------------------------------------------------------------------------------
+EXEMPLO 5 | INDEX: 137
+SENTIMENTO: POSITIVOS (1)
+NARRATIVA (Limite 2000 carac.):
+chexsystems inquire
+--------------------------------------------------------------------------------
+
+==================== >>> EXEMPLOS NEGATIVOS (0) (v512) <<< ====================
+EXEMPLO 1 | INDEX: 0
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+debt completely inaccurate devastate consumer report appear two different name use vary report maybe two different collection agencies know need move immediately debt arise take rental owner court right stay residence nothing charge show etc order court say leave premise pay fee rental owner add fee leave claim damage property court order fee order leave premise please delete debt will attach court order etc
+--------------------------------------------------------------------------------
+EXEMPLO 2 | INDEX: 1
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+year make deposit use check clear next day withdraw balance go bank america check account check balance show debithold balance decrease immediately call bofa customer service twice first time wasnt give answer clearly second time call lady say wasnt sure research say will send money back reason give clearly inconvenient need pay tax due now air bofa check account frustrate scare anxious im gon na lose
+--------------------------------------------------------------------------------
+EXEMPLO 3 | INDEX: 2
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+call year cancel internet service move go options see service available new area wasnt set date cancelation year continue charge service result call refund time log turn auto pay still continue charge eventually send collections many call keep say fix backend never happen call collections company sunrise cred service explain proof keep put long hold transfer speak line say cant pull account system etc theres serious wrong
+--------------------------------------------------------------------------------
+EXEMPLO 4 | INDEX: 3
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+greetings write formally escalate ongoing issue regard closure citibank account matter previously raise consumer financial protection bureau case contact executive response team despite outreach issue remain unresolved account close year inform remain fund return via mail check within day timeframe today receive fund receive confirmation check issue receive track detail mail confirmation even visibility final balance account time closure stage remain without access fund without clarity status make multiple attempt follow customer service team include recent call approximately two weeks ago tell contact within one week followup occur pattern communication leave without reliable information resolution delay now exceed originally communicate day period explanation provide addition give formal write confirmation account fully close hold outstanding liabilities citibank matter serious concern want ensure bank record future relationships negatively impact currently locate outside unite state incur ongoing financial cost attempt resolve issue spend approximately per month international call customer service team without receive meaningful update progress situation financially logistically unreasonable clarify issue end prevent completion process confirm mail address file correct verify bank institutions able receive process international check without issue external barriers delay return fund give request immediate write confirmation account closure status confirmation hold outstanding liabilities final account balance time closure full update status fund include whether check issue date issuance mail address use available track information check yet issue request clear explanation delay immediate process payment give prolong delay lack transparency financial burden cause prepare escalate matter appropriate regulatory channel resolve promptly expect clear complete response soon possible thank
+--------------------------------------------------------------------------------
+EXEMPLO 5 | INDEX: 4
+SENTIMENTO: NEGATIVOS (0)
+NARRATIVA (Limite 2000 carac.):
+contest credit card charge local residence sign lease within hour movein date provide citi lease date picture post sign detail statement happen documentation conversations company regard resident days citi reverse charge provide statement company claim trespass request removal statements false live residence sign lease include monthly fee believe citi conduct thorough investigation case even provide evidence contradict company s false claim
+--------------------------------------------------------------------------------
